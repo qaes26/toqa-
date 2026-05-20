@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى تقى.. أحلى صدفة في حياتي</title>
+    
+    <!-- خطوط عربية كلاسيكية فاخرة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- مكتبة Tailwind CSS للتصميم العصري التفاعلي -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        romantic: {
+                            gold: '#C5A880',      // ذهبي ملكي معتق
+                            burgundy: '#5C1D24',  // خمري دافئ (مخملي)
+                            rose: '#D291BC',      // وردي ناعم
+                            cream: '#FDFBF7',     // كريمي هادئ كالحرير
+                            dark: '#2E1A1C'       // بني محمر داكن جداً
+                        }
+                    },
+                    fontFamily: {
+                        'amiri': ['Amiri', 'serif'],
+                        'ruqaa': ['Aref Ruqaa', 'serif'],
+                        'cairo': ['Cairo', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* خلفية مخملية كلاسيكية مع لمسة ورق قديم */
+        body {
+            background-color: #1a080a;
+            background-image: radial-gradient(circle, #3a1519 0%, #170507 100%);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* تأثير تساقط الورد */
+        #petals-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .petal {
+            position: absolute;
+            background-color: #ff3366;
+            border-radius: 150% 0 150% 150%;
+            opacity: 0.7;
+            transform-origin: left bottom;
+            animation: fade-down 10s linear infinite;
+        }
+
+        @keyframes fade-down {
+            0% {
+                transform: translateY(-10%) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+            }
+            90% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* ورقة الرسالة الكلاسيكية التفاعلية */
+        .love-letter {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            background: #faf5eb;
+            border: 1px solid #eadeca;
+            position: relative;
+        }
+
+        /* الصور الرومانسية (ستايل بولارويد عتيق دافئ) */
+        .polaroid {
+            background: #fdfdfd;
+            padding: 12px 12px 24px 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            border: 1px solid #ece5da;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .polaroid:hover {
+            transform: scale(1.05) rotate(0deg) translateY(-5px) !important;
+            box-shadow: 0 15px 35px rgba(210, 145, 188, 0.4);
+            z-index: 10;
+        }
+
+        .sepia-romantic {
+            filter: sepia(0.4) contrast(1.05) saturate(1.1) brightness(0.95);
+            transition: filter 0.5s ease;
+        }
+        .polaroid:hover .sepia-romantic {
+            filter: sepia(0.1) contrast(1.1) saturate(1.2) brightness(1);
+        }
+
+        /* تخصيص مشغل الصوت ليناسب الواجهة */
+        audio::-webkit-media-controls-panel {
+            background-color: #fdfbf7;
+            border: 1px solid #c5a880;
+        }
+
+        /* حركة دوران الأسطوانة */
+        @keyframes spin-record {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spinning {
+            animation: spin-record 5s linear infinite;
+        }
+
+        /* رسوم الحركة للقلوب والظهور الناعم */
+        .fade-in-up {
+            animation: fadeInUp 1.5s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="text-romantic-dark min-h-screen flex flex-col items-center justify-between p-4 sm:p-8 font-amiri">
+
+    <!-- حاوية بتلات الورد المتساقطة -->
+    <div id="petals-container"></div>
+
+    <!-- المحتوى الرئيسي للموقع -->
+    <main class="w-full max-w-4xl z-10 my-auto py-8">
+        
+        <!-- بطاقة المعايدة الرومانسية الرئيسية -->
+        <div class="love-letter rounded-2xl p-6 sm:p-12 md:p-16 relative overflow-hidden fade-in-up">
+            
+            <!-- حواف ذهبية مزخرفة عتيقة -->
+            <div class="absolute top-0 right-0 w-24 h-24 border-t-2 border-r-2 border-romantic-gold/60 rounded-tr-2xl m-3"></div>
+            <div class="absolute bottom-0 left-0 w-24 h-24 border-b-2 border-l-2 border-romantic-gold/60 rounded-bl-2xl m-3"></div>
+
+            <!-- هيدر الصفحة: غزل ناعم وخطوط كلاسيكية -->
+            <header class="text-center mb-10">
+                <span class="text-romantic-burgundy font-ruqaa text-xl sm:text-2xl tracking-widest block mb-2 opacity-90">يا مَوطنَ قلبي، يا مَلاذي الأجمل..</span>
+                <h1 class="font-ruqaa text-5xl sm:text-7xl font-bold text-romantic-burgundy leading-none my-4">تُــقـى</h1>
+                <p class="font-amiri italic text-xl sm:text-2xl text-romantic-gold font-bold mt-2">"أنتِ لستِ صدفة عابرة، أنتِ أجمل أقدار العمر وأحلاها"</p>
+                <div class="flex justify-center items-center gap-3 mt-6">
+                    <span class="h-[1px] w-16 bg-romantic-gold/50"></span>
+                    <span class="text-romantic-burgundy text-xl">❤</span>
+                    <span class="h-[1px] w-16 bg-romantic-gold/50"></span>
+                </div>
+            </header>
+
+            <!-- مشغل الموسيقى الفينيل الأنيق -->
+            <section class="max-w-xl mx-auto mb-12 bg-white/70 p-6 rounded-2xl border border-romantic-gold/30 shadow-inner flex flex-col md:flex-row items-center gap-6">
+                <!-- أسطوانة الفينيل للـ MP3 -->
+                <div class="relative w-28 h-28 flex-shrink-0">
+                    <div id="vinyl" class="w-full h-full rounded-full bg-neutral-900 border-4 border-neutral-800 shadow-lg flex items-center justify-center relative transition-transform">
+                        <!-- مسارات الأسطوانة -->
+                        <div class="absolute w-[85%] h-[85%] border border-neutral-700/60 rounded-full"></div>
+                        <div class="absolute w-[65%] h-[65%] border border-neutral-700/60 rounded-full"></div>
+                        <!-- الملصق الرومانسي في وسط الأسطوانة -->
+                        <div class="w-10 h-10 bg-romantic-burgundy rounded-full flex items-center justify-center border-2 border-romantic-gold z-10 shadow-md">
+                            <span class="text-white text-xs">❤</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- التحكم والكلمات الشاعرية -->
+                <div class="flex-grow text-center md:text-right w-full">
+                    <p class="text-lg sm:text-xl font-bold italic text-romantic-burgundy leading-relaxed mb-4">
+                        "وعمري ما أشكي من حبك.. مهما غرامك لوعني..<br>
+                        لكن في ليلة من ليالي الشوق، ألاقي عيونك تناديني..."
+                    </p>
+                    <!-- تشغيل الأغنية المرفوعة بنفس اسم الملف -->
+                    <audio id="audioPlayer" src="song1.mp3" controls class="w-full mt-2 rounded-lg"></audio>
+                </div>
+            </section>
+
+            <!-- معرض الصور الرومانسية الدافئة -->
+            <section class="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-12 my-12 px-2">
+                <!-- الصورة الأولى: دفء اللقاء وجمال المشاعر -->
+                <div class="polaroid transform -rotate-2 mx-auto max-w-[280px]">
+                    <div class="overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80" 
+                             alt="قلوب ووداد كلاسيكي" 
+                             class="w-full h-56 object-cover sepia-romantic">
+                    </div>
+                    <div class="pt-4 text-center">
+                        <h3 class="font-ruqaa text-xl text-romantic-burgundy font-bold">حين التقيتكِ أول مرة..</h3>
+                        <p class="text-sm text-romantic-dark/70 font-sans mt-1">توقف الزمن لتبدأ دقات قلبي</p>
+                    </div>
+                </div>
+
+                <!-- الصورة الثانية: الورود ورسائل الحب الدافئة -->
+                <div class="polaroid transform rotate-3 mx-auto max-w-[280px]">
+                    <div class="overflow-hidden rounded">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80" 
+                             alt="ورد أحمر وشموع دافئة" 
+                             class="w-full h-56 object-cover sepia-romantic">
+                    </div>
+                    <div class="pt-4 text-center">
+                        <h3 class="font-ruqaa text-xl text-romantic-burgundy font-bold">بين طيات روحي..</h3>
+                        <p class="text-sm text-romantic-dark/70 font-sans mt-1">حبكِ ينمو كوردة أبدية لا تذبل</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- غزل مكتوب بنبضات الروح ورائع الأسلوب -->
+            <section class="text-center max-w-2xl mx-auto my-12 px-4 leading-relaxed bg-romantic-cream/60 p-6 sm:p-8 rounded-xl border border-dashed border-romantic-gold/50">
+                <h3 class="font-ruqaa text-2xl sm:text-3xl text-romantic-burgundy mb-4">رسالة غزل لعينيكِ الفاتنتين</h3>
+                <p class="text-lg sm:text-xl text-romantic-dark/95 leading-loose">
+                    سألتُ نفسي يوماً، كيف لصدفةٍ أن تزنَ كوناً بأكمله؟ وكيف لملامحَ دافئة كملامحكِ يا <strong class="text-romantic-burgundy">تقى</strong> أن تطوي مسافات الوحشة في قلبي؟
+                    أنتِ السحرُ الذي طالما بحثتُ عنه في دواوين الشعراء وفي طيات حكايا العشق القديم. في عينيكِ هدوء المساء، وفي ضحكتكِ عذوبة ألحان الزمن الجميل، كصوتِ أوتار العودِ حين يعزف هائماً بنغمات اللقاء.
+                </p>
+            </section>
+
+            <!-- رسالة سرية تفاعلية قابلة للفتح -->
+            <section class="text-center my-8">
+                <button id="openLetterBtn" class="bg-romantic-burgundy hover:bg-romantic-dark text-white px-8 py-3 rounded-full font-ruqaa text-lg shadow-lg transition duration-300 transform hover:scale-105 inline-flex items-center gap-2">
+                    <span>✉</span>
+                    <span>افتحي رسالتي السرية لكِ يا تقى</span>
+                </button>
+
+                <!-- رسالة الحب المخفية تظهر بالضغط -->
+                <div id="secretLetter" class="hidden mt-6 p-6 bg-white border border-romantic-gold rounded-xl shadow-xl max-w-lg mx-auto transform transition duration-500 scale-95 opacity-0">
+                    <p class="text-lg text-romantic-burgundy font-bold mb-4 font-ruqaa">سرٌّ لا يعرفه إلا قلبي..</p>
+                    <p class="text-romantic-dark text-lg leading-relaxed italic">
+                        "لو كان لي أن أختار من هذا العمر وطناً، لاخترتُ صدركِ مكاناً دافئاً، ولو كان لي أن أعيد صياغة الأقدار، لما تمنيت سوى أن تصبح صدفة لقائي بكِ هي بداية البدايات وأجمل النهايات المكتوبة بمداد الذهب."
+                    </p>
+                    <div class="mt-4 text-romantic-gold text-2xl">❤❤❤</div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- فوتر مصمم بشكل رائع ويحمل بصمتك المميزة -->
+    <footer class="w-full max-w-4xl text-center pb-8 pt-4 z-10">
+        <div class="inline-block bg-white/10 backdrop-blur-md px-8 py-3 rounded-full border border-white/20 shadow-lg transform transition duration-300 hover:scale-105">
+            <p class="font-ruqaa text-xl text-romantic-gold/95 drop-shadow">
+                بكل الحب والوداد.. <span class="text-white">من إعداد قيس جازي</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- سكربت تفاعل الموسيقى، تساقط الورد، وفتح الرسائل -->
+    <script>
+        // 1. تساقط بتلات الورد تلقائياً وبألوان رومانسية مختلفة قليلاً
+        const petalsContainer = document.getElementById('petals-container');
+        const colors = ['#5C1D24', '#D291BC', '#ff3366', '#e05a74', '#c22d4c'];
+        
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            
+            // تخصيص مقاسات ومواقع عشوائية للبتلات
+            const size = Math.random() * 15 + 10; // بين 10px و 25px
+            petal.style.width = `${size}px`;
+            petal.style.height = `${size}px`;
+            
+            petal.style.left = `${Math.random() * 100}vw`;
+            petal.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            
+            // سرعة ونعومة السقوط
+            const duration = Math.random() * 6 + 6; // بين 6s و 12s
+            petal.style.animationDuration = `${duration}s`;
+            
+            petalsContainer.appendChild(petal);
+            
+            // إزالة البتلة بعد انتهاء الأنيميشن لتجنب ثقل الصفحة
+            setTimeout(() => {
+                petal.remove();
+            }, duration * 1000);
+        }
+
+        // إنشاء بتلات باستمرار
+        setInterval(createPetal, 400);
+
+        // 2. تدوير أسطوانة الفينيل عند تشغيل الأغنية وتوقيفها عند التوقف
+        const audioPlayer = document.getElementById('audioPlayer');
+        const vinyl = document.getElementById('vinyl');
+
+        audioPlayer.addEventListener('play', () => {
+            vinyl.classList.add('spinning');
+        });
+
+        audioPlayer.addEventListener('pause', () => {
+            vinyl.classList.remove('spinning');
+        });
+
+        audioPlayer.addEventListener('ended', () => {
+            vinyl.classList.remove('spinning');
+        });
+
+        // 3. فتح الرسالة السرية الخاصة بتقى بتأثير حركي ناعم
+        const openLetterBtn = document.getElementById('openLetterBtn');
+        const secretLetter = document.getElementById('secretLetter');
+
+        openLetterBtn.addEventListener('click', () => {
+            if (secretLetter.classList.contains('hidden')) {
+                secretLetter.classList.remove('hidden');
+                // جعل الظهور متناغماً بعد إزالة الاختفاء
+                setTimeout(() => {
+                    secretLetter.classList.remove('scale-95', 'opacity-0');
+                    secretLetter.classList.add('scale-100', 'opacity-100');
+                }, 50);
+                openLetterBtn.innerHTML = "<span>💌</span><span>أغلقي رسالتي السرية</span>";
+            } else {
+                secretLetter.classList.remove('scale-100', 'opacity-100');
+                secretLetter.classList.add('scale-95', 'opacity-0');
+                setTimeout(() => {
+                    secretLetter.classList.add('hidden');
+                }, 500);
+                openLetterBtn.innerHTML = "<span>✉</span><span>افتحي رسالتي السرية لكِ يا تقى</span>";
+            }
+        });
+    </script>
+</body>
+</html>
+
+```
